@@ -1,3 +1,40 @@
+html,body{
+    height: 100%;
+}
 body{
-    background: pink;
+    background:  url("../image/imagen\ 2.png") no-repeat;
+    background-attachment: fixed;
+    background-size:cover;
+}
+h1{
+    color: brown;
+
+}
+.titulo{
+    letter-spacing:20px; 
+    font-family:Impact;
+    font-size:32px;
+    text-shadow:0 0 10px rgb(204, 30, 30);
+
+}
+.foto img{
+    transform: rotate(-5deg);
+    box-shadow: 5px 5px 10px black;
+    border-radius: 20px;
+    filter:sepia(1);
+    width: 300px;
+    transition:all linear 0.5s;  
+}
+.foto img:hover{
+    filter:invert(0);
+}
+#textounico{
+width: 60%;
+margin:0 auto;
+column-count:2;
+column-rule:solid 2px red;
+text-align:justify;
+background:rgba(255,255,255,0.8);
+padding:2em;
+font-size:20px;
 }
